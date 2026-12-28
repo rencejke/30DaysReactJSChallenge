@@ -135,15 +135,87 @@ if(itemCheck !== -1){
 
 //14 Filter out companies which have more than one 'o' without the filter method
 
-// let itCompanies2 = [];
+let result = [];
 
-// for(let i =0; i < itCompanies; i++){
+for(let i = 0; i < itCompanies.length; i++){
     
-//    let itemCheck = itCompanies.split('');
+     if(itCompanies[i].toLowerCase().split('o').length - 1 > 1){
+        result.push(itCompanies[i]);
+     }
 
-//    if()
+} 
+console.log(result); //[ 'Facebook', 'Google', 'Microsoft' ]
 
-// } 
+
+//15 Sort the array using sort() method
+
+let sortedCompanies = itCompanies.sort();
+console.log(sortedCompanies);
+
+/*
+
+[
+  'Amazon',
+  'Apple',
+  'Facebook',
+  'Google',
+  'IBM',
+  'Microsoft',
+  'Oracle'
+]
+
+*/
+
+
+
+//16 Reverse the array using reverse() method
+
+let reverseCompany = itCompanies.reverse();
+console.log(reverseCompany);
+/*
+
+[
+  'Amazon',
+  'Oracle',
+  'IBM',
+  'Apple',
+  'Microsoft',
+  'Google',
+  'Facebook'
+]
+
+*/
+
+//17 Slice out the first 3 companies from the array
+
+console.log(itCompanies.slice(0, 3)); //[ 'Facebook', 'Google', 'Microsoft' ]
+
+//18 Slice out the last 3 companies from the array
+console.log(itCompanies.slice(4, itCompanies.length)); //[ 'IBM', 'Oracle', 'Amazon' ]
+
+//19 Slice out the middle IT company or companies from the array
+let getMiddle = Math.floor((itCompanies.length / 2));
+console.log(itCompanies.slice(getMiddle, getMiddle + 1));
+
+//20 Remove the first IT company from the array
+
+itCompanies.shift();
+console.log(itCompanies); //[ 'Google', 'Microsoft', 'Apple', 'IBM', 'Oracle', 'Amazon' ]
+
+//21 Remove the middle IT company or companies from the array
+itCompanies.splice(3,1);
+console.log(itCompanies); //[ 'Facebook', 'Google', 'Microsoft', 'Apple', 'IBM', 'Oracle' ]
+
+//22 Remove the last IT company from the array
+itCompanies.pop();
+console.log(itCompanies); //[ 'Facebook', 'Google', 'Microsoft', 'Apple', 'IBM', 'Oracle' ]
+
+//23 Remove all IT companies
+console.log(itCompanies.splice(itCompanies.splice(0, itCompanies.length))); //[]
+
+
+
+
 
 
 
