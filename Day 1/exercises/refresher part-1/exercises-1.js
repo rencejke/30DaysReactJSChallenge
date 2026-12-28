@@ -146,7 +146,6 @@ for(let i = 0; i < itCompanies.length; i++){
 } 
 console.log(result); //[ 'Facebook', 'Google', 'Microsoft' ]
 
-
 //15 Sort the array using sort() method
 
 let sortedCompanies = itCompanies.sort();
@@ -165,8 +164,6 @@ console.log(sortedCompanies);
 ]
 
 */
-
-
 
 //16 Reverse the array using reverse() method
 
